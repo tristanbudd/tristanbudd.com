@@ -642,6 +642,29 @@ export default function ProjectSection({
                 </button>
               </div>
             )}
+
+            {/* More on GitHub note (Full page showcase only) */}
+            {!isPreview && (
+              <div className="3xl:mt-24 3xl:p-12 3xl:rounded-3xl 4xl:mt-28 4xl:p-14 5xl:mt-32 5xl:p-20 mt-16 flex flex-col gap-6 rounded-2xl border border-zinc-200/60 bg-white/40 p-8 shadow-xs backdrop-blur-md md:flex-row md:items-center md:justify-between md:p-10">
+                <div className="3xl:gap-3 5xl:gap-5 flex flex-col gap-2 text-left">
+                  <span className="3xl:text-sm 4xl:text-base 5xl:text-lg text-xs font-bold tracking-widest text-zinc-500 uppercase">
+                    More Projects
+                  </span>
+                  <EmptyHeadingTag className="3xl:text-4xl 4xl:text-5xl 5xl:text-6xl text-2xl font-extrabold tracking-tight text-black sm:text-3xl">
+                    Looking for more?
+                  </EmptyHeadingTag>
+                  <p className="3xl:text-lg 3xl:max-w-2xl 4xl:text-xl 4xl:max-w-3xl 5xl:text-2xl 5xl:max-w-4xl max-w-xl text-sm leading-relaxed text-zinc-600 sm:text-base">
+                    These are my most notable projects. You can find plenty more on my GitHub,
+                    including my college and university projects.
+                  </p>
+                </div>
+                <CTAButton
+                  text="View My GitHub"
+                  href="https://github.com/tristanbudd"
+                  className="w-fit shrink-0"
+                />
+              </div>
+            )}
           </>
         )}
 
