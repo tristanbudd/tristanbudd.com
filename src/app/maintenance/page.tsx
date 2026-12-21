@@ -5,7 +5,7 @@
  * @description Screen displayed when the application is under maintenance.
  */
 
-import { Github, Linkedin } from "lucide-react";
+import { FiGithub, FiLinkedin } from "react-icons/fi";
 
 export default function MaintenancePage() {
   return (
@@ -71,7 +71,7 @@ export default function MaintenancePage() {
               className="flex items-center gap-2 text-sm font-semibold text-zinc-500 transition-colors hover:text-black"
               aria-label="GitHub Profile"
             >
-              <Github className="h-4 w-4" />
+              <FiGithub className="h-4 w-4" />
               <span>GitHub</span>
             </a>
             <a
@@ -81,7 +81,7 @@ export default function MaintenancePage() {
               className="flex items-center gap-2 text-sm font-semibold text-zinc-500 transition-colors hover:text-black"
               aria-label="LinkedIn Profile"
             >
-              <Linkedin className="h-4 w-4" />
+              <FiLinkedin className="h-4 w-4" />
               <span>LinkedIn</span>
             </a>
           </div>

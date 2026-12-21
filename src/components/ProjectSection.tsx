@@ -15,7 +15,6 @@ import {
   ChevronLeft,
   ChevronRight,
   ExternalLink,
-  Github,
   Search,
   X,
 } from "lucide-react";
@@ -23,6 +22,7 @@ import { useLenis } from "lenis/react";
 import Image from "next/image";
 import Link from "next/link";
 import * as React from "react";
+import { FiGithub } from "react-icons/fi";
 import { useTransition } from "../context/TransitionContext";
 import CTAButton from "./CTAButton";
 import DbOfflineMessage from "./DbOfflineMessage";
@@ -173,7 +173,7 @@ function ProjectCard({
                 className="rounded-sm text-zinc-400 transition-colors duration-300 hover:text-black focus:outline-hidden focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2"
                 aria-label={`${project.title} GitHub Repository`}
               >
-                <Github className="3xl:h-5.5 3xl:w-5.5 4xl:h-6.5 4xl:w-6.5 5xl:h-7.5 5xl:w-7.5 h-4.5 w-4.5" />
+                <FiGithub className="3xl:h-5.5 3xl:w-5.5 4xl:h-6.5 4xl:w-6.5 5xl:h-7.5 5xl:w-7.5 h-4.5 w-4.5" />
               </a>
             )}
             {project.projectUrl && (

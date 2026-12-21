@@ -6,20 +6,11 @@
  */
 
 import { useLenis } from "lenis/react";
-import {
-  ArrowRight,
-  ChevronDown,
-  ExternalLink,
-  Github,
-  Linkedin,
-  Loader2,
-  Mail,
-  Menu,
-  X,
-} from "lucide-react";
+import { ArrowRight, ChevronDown, ExternalLink, Loader2, Mail, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { FiGithub, FiLinkedin } from "react-icons/fi";
 import { useTransition } from "../context/TransitionContext";
 import CTAButton from "./CTAButton";
 import { trackNavigation } from "@/lib/gtm";
@@ -30,11 +21,11 @@ const getSocialIcon = (label: string) => {
   const lower = label.toLowerCase();
   if (lower.includes("github"))
     return (
-      <Github className="h-4 w-4 shrink-0 text-zinc-500 transition-colors duration-200 group-hover/item:text-black group-hover/subitem:text-black" />
+      <FiGithub className="h-4 w-4 shrink-0 text-zinc-500 transition-colors duration-200 group-hover/item:text-black group-hover/subitem:text-black" />
     );
   if (lower.includes("linkedin"))
     return (
-      <Linkedin className="h-4 w-4 shrink-0 text-zinc-500 transition-colors duration-200 group-hover/item:text-black group-hover/subitem:text-black" />
+      <FiLinkedin className="h-4 w-4 shrink-0 text-zinc-500 transition-colors duration-200 group-hover/item:text-black group-hover/subitem:text-black" />
     );
   if (lower.includes("email") || lower.includes("mail"))
     return (

@@ -7,10 +7,11 @@
 
 import { trackCTA, trackNavigation } from "@/lib/gtm";
 import { useLenis } from "lenis/react";
-import { ArrowUp, Github, Globe, Linkedin, Mail, Twitter } from "lucide-react";
+import { ArrowUp, Globe, Mail } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React from "react";
+import { FiGithub, FiLinkedin, FiTwitter } from "react-icons/fi";
 import { RiOpenaiFill } from "react-icons/ri";
 import { SiAnthropic, SiGmail, SiNpm, SiPerplexity } from "react-icons/si";
 import packageJson from "../../package.json";
@@ -46,10 +47,10 @@ export interface FooterProps {
 }
 
 const socialIcons: Record<string, React.ComponentType<{ className?: string }>> = {
-  github: Github,
-  linkedin: Linkedin,
+  github: FiGithub,
+  linkedin: FiLinkedin,
   email: Mail,
-  twitter: Twitter,
+  twitter: FiTwitter,
   website: Globe,
 };
 

@@ -47,7 +47,7 @@ And much more!
 ## Preview Images
 
 <div align="center">
-    
+
 ### Portfolio Homepage
 
 <img width="1920" height="8356" alt="Portfolio Homepage (Full)" src="https://github.com/user-attachments/assets/83053154-e908-4ee8-9774-f62dd4e4a56a" />

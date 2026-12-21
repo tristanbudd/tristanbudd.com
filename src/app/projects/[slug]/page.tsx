@@ -3,12 +3,13 @@
  * @description Dynamic projects case study page (route: /projects/[slug]).
  */
 
-import * as Icons from "lucide-react";
+import * as LucideIcons from "lucide-react";
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import Image from "next/image";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { FiGithub, FiLinkedin, FiTwitter } from "react-icons/fi";
 import BackButton from "../../../components/BackButton";
 import DbOfflineMessage from "../../../components/DbOfflineMessage";
 import Footer from "../../../components/Footer";
@@ -19,6 +20,9 @@ import { footerNavGroups, footerSocials, navItems } from "../../../data/portfoli
 import { type CustomField, type Project } from "../../../data/projects";
 import { prisma } from "../../../lib/db";
 import { parseMarkdown } from "../../../lib/markdownParser";
+
+// Lucide no longer ships brand icons
+const Icons = { ...LucideIcons, Github: FiGithub, Linkedin: FiLinkedin, Twitter: FiTwitter };
 const { ChevronRight, ExternalLink, Github } = Icons;
 
 interface PageProps {
